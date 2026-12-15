@@ -35,7 +35,7 @@ Students
 
 News
 ======
-* **11/2026** One Paper is accepted by Data Mining and Knowledge Discovery (DMKD).
+* **12/2026** One Paper is accepted by Data Mining and Knowledge Discovery (DMKD).
 * **10/2026** One Paper is accepted by Intelligent Systems with Applications.
 * **09/2026** One Paper is accepted by ACSAC 2026.
 * **09/2026** *Received research funding from U.S. EPA as Co-PI.* 
